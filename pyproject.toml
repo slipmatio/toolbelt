@@ -3,8 +3,8 @@ name = "toolbelt"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
-requires-python = ">=3.15.2"
+requires-python = ">=3.15.3"
 dependencies = [
-    "fastapi[all]>=0.165.1",
+    "fastapi[all]>=0.166.0",
     "pytest>=9.2.0",
 ]
